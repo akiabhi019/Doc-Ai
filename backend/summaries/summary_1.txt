@@ -1,0 +1,16 @@
+### Summary:
+
+The document outlines an offer for ABHAY M R to participate in the AI GPU Summer Internship program at Presidency University, organized by the AI Centre of Excellence, Accelerated by NVIDIA. The internship offers intensive training over 10 days in July 2026 on a state-of-the-art NVIDIA H200 Tensor Core GPU Cluster.
+
+#### Key Points:
+- **Program Overview**: Structured as a 30-hour program with specific modules covering AI foundations, deep learning essentials, advanced AI concepts, and capstone project. Includes hands-on coding workshops, theoretical sessions, GPU lab work, and mentor-led projects.
+  
+- **Technical Setup**: Students receive access to an exclusive container instance on the H200 architecture with 141 GB of memory, specialized for large language model tasks. There are strict guidelines on computing usage (e.g., no cryptocurrency mining or unauthorized training) and ethical considerations.
+
+- **Attendance & Policies**: Mandatory attendance is required; any missed days without prior approval will result in disqualification. Attendance must be punctual to avoid being marked as an absence, with late arrivals exceeding 30 minutes considered absences.
+  
+- **Performance Evaluation**: Continuous assessments include daily lab submissions (35%), a class test on Day 5 (10%), and the capstone project including a technical report and live demonstration/presentation (45%).
+  
+- **Acknowledgment & Undertaking**: ABHAY M R is required to sign an acknowledgment stating that he/she has read, understood, and agrees to follow all program rules and deadlines.
+
+The internship aims to provide hands-on experience with state-of-the-art AI technology and computational tools, culminating in a comprehensive project.
